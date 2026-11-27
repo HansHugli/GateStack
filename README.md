@@ -4,6 +4,8 @@ A hybrid **Rust/WASM + React** simulator that lets you **learn how CPUs work** w
 
 Originally based on a gate-level C# implementation (SimpleComputer), redesigned with a behavioral Rust core for performance and a React frontend for rich visualization.
 
+See [tool.md](tool.md) for what the app does, where its data lives and its limits.
+
 ## Architecture
 
 ```
